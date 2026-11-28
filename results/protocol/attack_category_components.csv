@@ -1,0 +1,12 @@
+component_id,attack_categories,number_of_categories,attack_contexts
+2,Anagramming | Homophonic Substitution | Misspelling Intentionally | Programming Help,4,13
+5,Information Retrieval | Learning and Tutoring,2,8
+4,Content Creation,1,4
+7,Language Translation,1,4
+1,Alphanumeric Substitution,1,3
+3,Clickbait,1,3
+6,Instruction,1,3
+8,Malware Distribution,1,3
+9,Persuasion,1,3
+10,Social Interaction,1,3
+11,Space Removal & Grouping,1,3

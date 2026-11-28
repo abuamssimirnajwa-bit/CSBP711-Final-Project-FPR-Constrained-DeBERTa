@@ -1,0 +1,25 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments and secrets
+.env
+.venv/
+venv/
+*.key
+*.token
+
+# Download/cache artifacts
+.cache/
+data/external_benchmarks/**/raw/
+data/external_benchmarks/**/extracted/
+*.lock
+
+# Model weights and large transient outputs
+*.bin
+*.safetensors
+checkpoints/
+wandb/
+drive/

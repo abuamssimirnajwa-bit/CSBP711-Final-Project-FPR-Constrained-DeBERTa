@@ -1,0 +1,3 @@
+system,Attack Recall Mean (%),Attack Recall Std (%),Internal FPR Mean (%),Internal FPR Std (%),LLMail Monitor FPR Mean (%),LLMail Monitor FPR Std (%)
+FPR-Constrained DeBERTa,100.0,0.0,0.0,0.0,0.0,0.0
+Standard DeBERTa,100.0,0.0,0.0,0.0,50.5,1.12

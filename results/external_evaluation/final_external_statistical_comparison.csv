@@ -1,0 +1,2 @@
+clean_emails,standard_false_positive_rate,proposed_false_positive_rate,absolute_fpr_reduction,relative_fpr_reduction,bootstrap_95_ci_lower,bootstrap_95_ci_upper,reduced_false_positives,increased_false_positives,mcnemar_p_value
+249,0.5261044176706827,0.42971887550200805,0.09638554216867468,0.18320610687022898,0.04819277108433734,0.14457831325301207,33,9,0.0002715392342906853

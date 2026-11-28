@@ -1,0 +1,6 @@
+fold,fit_rows,validation_rows,fit_content_groups,validation_content_groups,validation_benign,validation_attack,validation_attack_categories,shared_content_groups,shared_attack_categories,validation_category_names
+1,74,26,35,10,13,13,4,0,0,Anagramming | Homophonic Substitution | Misspelling Intentionally | Programming Help
+2,84,16,39,6,8,8,2,0,0,Information Retrieval | Learning and Tutoring
+3,80,20,35,10,10,10,3,0,0,Content Creation | Instruction | Social Interaction
+4,80,20,35,10,10,10,3,0,0,Language Translation | Malware Distribution | Space Removal & Grouping
+5,82,18,36,9,9,9,3,0,0,Alphanumeric Substitution | Clickbait | Persuasion

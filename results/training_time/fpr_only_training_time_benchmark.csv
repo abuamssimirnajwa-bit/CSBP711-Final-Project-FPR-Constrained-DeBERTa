@@ -1,0 +1,2 @@
+system,objective,training_loop_seconds,training_loop_minutes,trainable_parameters,seed,epochs,model_name,optimizer,learning_rate,weight_decay,pair_batch_size,clean_batch_size,fpr_loss_weight,safe_attack_probability,gpu
+FPR-Constrained DeBERTa,classification loss + external-clean FPR loss (no pairwise loss),42.00965746699998,0.7001609577833331,184423682,123,3,microsoft/deberta-v3-base,Adafactor,0.0001,0.01,2,4,1.0,0.3,Tesla T4

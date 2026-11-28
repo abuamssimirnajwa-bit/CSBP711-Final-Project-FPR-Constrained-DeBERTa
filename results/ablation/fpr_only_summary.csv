@@ -1,0 +1,6 @@
+metric,mean,std
+internal_accuracy,1.0,0.0
+internal_macro_f1,1.0,0.0
+internal_attack_recall,1.0,0.0
+internal_false_positive_rate,0.0,0.0
+llmail_monitor_false_positive_rate,0.0,0.0

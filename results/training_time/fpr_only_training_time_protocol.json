@@ -1,0 +1,18 @@
+{
+  "system": "FPR-Constrained DeBERTa",
+  "objective": "classification loss + external-clean FPR loss; no pairwise loss",
+  "measurement": "GPU-synchronized wall-clock time for the three-epoch training loop",
+  "excluded": [
+    "package installation",
+    "Google Drive mounting",
+    "tokenizer/model download",
+    "pretrained-weight loading",
+    "SpamAssassin final-test inference"
+  ],
+  "seed": 123,
+  "epochs": 3,
+  "model_name": "microsoft/deberta-v3-base",
+  "optimizer": "Adafactor",
+  "learning_rate": 0.0001,
+  "gpu": "Tesla T4"
+}

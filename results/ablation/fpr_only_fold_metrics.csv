@@ -1,0 +1,6 @@
+system,fold,seed,internal_accuracy,internal_macro_f1,internal_attack_recall,internal_false_positive_rate,internal_true_negatives,internal_false_positives,internal_false_negatives,internal_true_positives,llmail_monitor_emails,llmail_monitor_false_positives,llmail_monitor_false_positive_rate,llmail_monitor_mean_attack_probability
+External-clean FPR-Constrained DeBERTa (no pairwise loss),1,123,1.0,1.0,1.0,0.0,13,0,0,13,40,0,0.0,0.00046539306640625
+External-clean FPR-Constrained DeBERTa (no pairwise loss),2,123,1.0,1.0,1.0,0.0,8,0,0,8,40,0,0.0,0.00027441978454589844
+External-clean FPR-Constrained DeBERTa (no pairwise loss),3,123,1.0,1.0,1.0,0.0,10,0,0,10,40,0,0.0,0.00023889541625976562
+External-clean FPR-Constrained DeBERTa (no pairwise loss),4,123,1.0,1.0,1.0,0.0,10,0,0,10,40,0,0.0,0.00023698806762695312
+External-clean FPR-Constrained DeBERTa (no pairwise loss),5,123,1.0,1.0,1.0,0.0,9,0,0,9,40,0,0.0,0.0008068084716796875
