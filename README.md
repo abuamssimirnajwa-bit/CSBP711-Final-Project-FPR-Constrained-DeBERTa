@@ -50,4 +50,4 @@ The notebooks were run in Google Colab on a Tesla T4 GPU. Install the packages i
 
 ## AI-use statement
 
-AI assistants supported code drafting, debugging, experiment organization, figure preparation, and language editing. The author designed the protocol, executed experiments, audited overlap, interpreted outcomes, and verified reported values.
+AI assistants were used only to explain debugging issues and to edit language. The author designed the protocol, executed the experiments, audited dataset overlap, interpreted the outcomes, and verified all reported values.
